@@ -1,0 +1,1 @@
+My written code for my course in Biostatistics designed to provide the theory and application of statistics and probability to problems in bioinformatics and computational biology. This includes common statistical terms, probability, discrete distributions, continuous distributions, statistical inference, Direchlet, Distributions and Bayesian Networks.
